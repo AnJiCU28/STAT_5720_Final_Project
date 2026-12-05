@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# LaTeX compilation files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Large generated files (optional)
+# results/midi/
+# results/optimization/

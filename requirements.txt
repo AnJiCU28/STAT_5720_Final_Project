@@ -1,0 +1,20 @@
+# Automatic Music Transcription Under Sonic Complexity
+# Tested project target: Python 3.10 (Windows / VS Code / Git Bash).
+# Install with: python -m pip install -r requirements.txt
+#
+# Spotify Basic Pitch provides its own inference backend dependencies.
+# On Windows/Python 3.10, its declared dependency is onnxruntime.
+basic-pitch==0.4.0
+
+# MIDI loading, note-level matching, and scoring.
+pretty_midi>=0.2.9,<0.3
+mir_eval>=0.6,<1.0
+
+# Numerical operations and report figures.
+numpy>=1.23,<2.0
+matplotlib>=3.7,<4.0
+
+# Other libraries (such as librosa, scipy, scikit-learn, resampy and
+# an inference backend) are installed transitively by Basic Pitch.
+# Optional: install an explicit backend via basic-pitch[onnx]==0.4.0
+# if your environment does not provide a working model runtime.

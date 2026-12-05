@@ -1,0 +1,36 @@
+{
+  "audio": "C:\\Users\\phlip\\OneDrive\\Desktop\\CU FALL 2026\\STAT 5720 - ML\\Final_Project\\data\\audio\\Synth_Complex_Render.wav",
+  "reference": "C:\\Users\\phlip\\OneDrive\\Desktop\\CU FALL 2026\\STAT 5720 - ML\\Final_Project\\data\\midi_reference\\piano_test.mid",
+  "iterations": 80,
+  "seed": 42,
+  "onset_tolerance": 0.05,
+  "baseline_parameters": {
+    "onset_threshold": 0.5,
+    "frame_threshold": 0.3,
+    "minimum_note_length_ms": 127.7
+  },
+  "optimized_parameters": {
+    "onset_threshold": 0.5743712305787162,
+    "frame_threshold": 0.18588313647939228,
+    "minimum_note_length_ms": 312.634425611547
+  },
+  "baseline_metrics": {
+    "precision": 0.20179372197309417,
+    "recall": 0.4205607476635514,
+    "f1": 0.27272727272727276,
+    "tp": 45,
+    "fp": 178,
+    "fn": 62,
+    "predicted_notes": 223
+  },
+  "optimized_metrics": {
+    "precision": 0.34782608695652173,
+    "recall": 0.5233644859813084,
+    "f1": 0.417910447761194,
+    "tp": 56,
+    "fp": 105,
+    "fn": 51,
+    "predicted_notes": 161
+  },
+  "unique_evaluations": 73
+}
